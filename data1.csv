@@ -1,0 +1,7 @@
+policy_id,company_name,policy_name,description,date_of_start
+1,XYZ,Bond Policy,Employees must serve a minimum of 1 year bond with the company.,2018-01-01
+2,XYZ,Leave Policy,"1 leave per month, i.e. 12 paid leaves per year.",2018-01-01
+3,XYZ,Work Hours,Office timing is 9 AM to 6 PM.,2018-01-01
+4,XYZ,Working Days,Employees must attend office Monday to Friday.,2018-01-01
+5,XYZ,Notice Period,Minimum 30 days’ notice period required for resignation.,2018-01-01
+6,XYZ,Company Start,Company XYZ was established on 01 January 2018.,2018-01-01
